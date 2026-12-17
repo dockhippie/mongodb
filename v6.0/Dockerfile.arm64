@@ -1,4 +1,4 @@
-FROM ghcr.io/dockhippie/ubuntu:22.04-arm64@sha256:1a9546f68371f185e1cfebed2ec9514508f73b06863368e210f714cf15f25112
+FROM ghcr.io/dockhippie/ubuntu:22.04-arm64@sha256:f199348114d653058b27fd09aa4a922f0aa5e2acb383044fc41af1eb65de910d
 
 VOLUME ["/var/lib/mongodb", "/var/lib/backup"]
 EXPOSE 27017 27018 27019
